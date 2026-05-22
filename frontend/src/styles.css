@@ -215,16 +215,13 @@ button:active { transform: translateY(1px); }
   border-color: var(--cyan);
 }
 
-/* Game Menu Overlay */
-#menu-screen { 
-  position: absolute; 
-  inset: 0; 
-  z-index: 99; 
-  background: rgba(5, 8, 10, 0.85); 
-  backdrop-filter: blur(20px);
-  display: flex; 
-  align-items: center; 
-  justify-content: center; 
+/* Game Menu Page */
+.menu-page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-gradient);
 }
 .menu-card { 
   width: min(600px, 92vw); 

@@ -320,7 +320,7 @@ class SimulationManager:
         def _save():
             try:
                 self.agent.save(path, trained_eps=self.sim["trained_eps"], reward_history=self.sim["reward_history"])
-                log.info("Model saved → %s", path)
+                log.info("Model saved -> %s", path)
             except Exception as exc:
                 log.error("Model save failed: %s", exc)
 

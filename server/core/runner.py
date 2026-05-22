@@ -47,7 +47,10 @@ class SimRunner:
         await self._m.emit_event(event, **kw)
 
     def _sleep(self) -> Coroutine:
-        return asyncio.sleep(self._sim["speed"])
+        delay = self._sim["speed"]
+        if delay <= 0:
+            delay = 0.005  # Force a tiny sleep to allow WebSocket reads to process
+        return asyncio.sleep(delay)
 
     @staticmethod
     def _outcome(terminated: bool, truncated: bool, reward: float) -> str:

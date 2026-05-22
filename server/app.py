@@ -53,6 +53,6 @@ async def on_startup():
 
     def _open():
         time.sleep(1.5)
-        webbrowser.open('http://127.0.0.1:8000')
+        webbrowser.open('http://127.0.0.1:8001')
 
     threading.Thread(target=_open, daemon=True).start()
